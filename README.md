@@ -5,5 +5,13 @@
 
 ***
 
+## Installation
+
+```sh
+!pip install -U pianoear
+```
+
+***
+
 ### Project Los Angeles
 ### Tegridy Code 2026
