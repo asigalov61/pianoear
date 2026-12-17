@@ -5,6 +5,15 @@
 
 ***
 
+## [UPDATE 12/16/2026] Pre-trained models and full codebase will be released shortly.
+
+## While you wait, please take a minute to check out PianoEAR output samples on SoundCloud:
+
+* [PianoEAR Enhanced Model Output Samples](https://soundcloud.com/aleksandr-sigalov-61/sets/pianoear-enhanced)
+* [PianoEAR Baseline Model Output Samples](https://soundcloud.com/aleksandr-sigalov-61/sets/pianoear)
+
+***
+
 ## Installation
 
 ```sh
