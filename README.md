@@ -9,8 +9,8 @@
 
 ## While you wait, please take a minute to check out PianoEAR output samples on SoundCloud:
 
-* [PianoEAR Enhanced Model Output Samples](https://soundcloud.com/aleksandr-sigalov-61/sets/pianoear-enhanced)
-* [PianoEAR Baseline Model Output Samples](https://soundcloud.com/aleksandr-sigalov-61/sets/pianoear)
+* [PianoEAR Enhanced Model Mastered Output Samples](https://soundcloud.com/aleksandr-sigalov-61/sets/pianoear)
+* [PianoEAR Enhanced Model Raw Output Samples](https://soundcloud.com/aleksandr-sigalov-61/sets/pianoear-enhanced)
 
 ***
 
