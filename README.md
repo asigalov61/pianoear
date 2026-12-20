@@ -8,6 +8,7 @@
 <p align="center">
   <a href="https://github.com/asigalov61/pianoear"><img src="https://badgen.net/badge/GitHub/PianoEAR/7254C8?icon=github" alt="PianoEAR on GitHub"></a>
   <a href="https://huggingface.co/projectlosangeles/pianoear"><img src="https://badgen.net/badge/Hugging%20Face/Models/B76A09?icon=huggingface" alt="PianoEAR models on Hugging Face"></a>
+  <a href="https://huggingface.co/spaces/projectlosangeles/PianoEAR"><img src="https://badgen.net/badge/Hugging%20Face/Space/8fce00?icon=huggingface" alt="PianoEAR demo on Hugging Face"></a>
   <a href="https://soundcloud.com/aleksandr-sigalov-61/sets/pianoear"><img src="https://badgen.net/badge/SoundCloud/Mastered/D54B12?icon=soundcloud" alt="Listen to mastered PianoEAR samples"></a>
   <a href="https://soundcloud.com/aleksandr-sigalov-61/sets/pianoear-enhanced"><img src="https://badgen.net/badge/SoundCloud/Raw/C53765?icon=soundcloud" alt="Listen to raw PianoEAR samples"></a>
   <br>
