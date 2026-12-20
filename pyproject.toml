@@ -1,0 +1,92 @@
+[build-system]
+requires = ["setuptools>=84.0.0", "wheel", "build"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pianoear"
+version = "26.12.28"
+description = "First-of-its-kind, SOTA, HQ, Hi-Fi stereo neural piano MIDI synthesizer"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [
+  { name = "Alex Lev" }
+]
+maintainers = [
+  { name = "Alex Lev" }
+]
+
+dependencies = [
+  "huggingface_hub",
+  "torch",
+  "z-transformers",
+  "numpy",
+  "soundfile",
+  "soxr",
+  "matplotlib",
+  "tqdm",
+  "ipywidgets",
+  "scipy",
+  "pyloudnorm",
+  "midisplitter",
+  "pytest"
+]
+
+keywords = [
+  "piano synthesis",
+  "piano renderer",
+  "pianoear",
+  "expressive piano",
+  "awesome",
+  "piano",
+  "piano performance",
+  "first of its kind",
+  "midi renderer",
+  "midi synthesizer",
+  "music",
+  "music ai",
+  "neural midi renderer",
+  "neural piano",
+  "neural soundfont",
+  "neural synthesis",
+  "piano synthesizer",
+  "sota",
+  "sota model",
+  "sota technique",
+  "midi",
+]
+
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Education",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Multimedia :: Sound/Audio",
+  "Topic :: Multimedia :: Sound/Audio :: MIDI",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Environment :: Console",
+  "Natural Language :: English",
+  "Typing :: Typed"
+]
+
+requires-python = ">=3.8"
+
+[project.readme]
+file = "pianoear/README.md"
+content-type = "text/markdown"
+
+[project.urls]
+Homepage = "https://github.com/asigalov61/pianoear"
+SoundCloud = "https://soundcloud.com/aleksandr-sigalov-61/sets/pianoear"
+Documentation = "https://github.com/asigalov61/pianoear"
+Issues = "https://github.com/asigalov61/pianoear/issues"
+Discussions = "https://github.com/asigalov61/pianoear/discussions"
+Dataset = "https://huggingface.co/datasets/projectlosangeles/Discover-MIDI-Dataset"

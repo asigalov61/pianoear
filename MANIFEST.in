@@ -1,0 +1,6 @@
+include pianoear/README.md
+recursive-include pianoear/ *
+recursive-include pianoear/baseline_midis *
+recursive-include pianoear/tests *
+recursive-include pianoear/docs *
+recursive-include pianoear/artwork *
