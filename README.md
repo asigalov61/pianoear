@@ -47,6 +47,37 @@ Alternativelly, install from source:
 
 ***
 
+## Quick Start
+
+```python
+# Import modules
+from pianoear import PianoEAR, synthesize, select_midi, master_audio
+```
+
+```python
+# One-line synthesis
+result = synthesize()  # sample 0, enhanced, raw WAV and concert master
+print(result.raw_path, result.mastered_path, result.take.audio.shape)
+print(result.take.sample_rate, result.take.stats, result.master_stats)
+
+# Full-featured synthesis
+piano = PianoEAR("enhanced_no_pedals", device="auto", compile_mode="eager")
+result = piano.synthesize(select_midi("Two Minutes To Midnight"), output_dir="renders")
+preview = piano.render("solo.mid", seconds=10, progress=True, return_latents=True)
+wave_bytes = preview.wav_bytes()
+path = preview.save("preview.wav")
+wet, stats = master_audio(preview.audio, preview.sample_rate, return_stats=True)
+
+# Long performances: reuse a renderer and keep both waveforms off the heap.
+result = piano.synthesize("medley.mid", return_audio=False, disk=True)
+
+# Local-only inference: supply both checkpoints explicitly.
+piano = PianoEAR(checkpoint="best.pt", weights="ear_vae2.pt", device="cpu")
+take = piano.render_score([480, [["note", 0, 480, 0, 60, 92]]], seed=42)
+```
+
+***
+
 ## Training and Inference Notebooks
 
 * [PianoEAR Training Notebook](https://huggingface.co/projectlosangeles/pianoear/blob/main/notebooks/PianoEAR_Training_Notebook.ipynb)
