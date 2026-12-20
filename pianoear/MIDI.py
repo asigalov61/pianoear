@@ -32,8 +32,6 @@ and put it in your PYTHONPATH.  MIDI.py depends on Python3.
 There is also a call-compatible translation into Lua of this
 module: see http://www.pjb.com.au/comp/lua/MIDI.html
 
-Backup web site: https://peterbillam.gitlab.io/miditools/
-
 The "opus" is a direct translation of the midi-file-events, where
 the times are delta-times, in ticks, since the previous event.
 
@@ -119,6 +117,16 @@ event, with a duration:
                 pass  # do something to channels 2,3,5,8 and 13
         itrack += 1
 
+Copyright 2009  Peter J. Billam
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+    http://www.apache.org/licenses/LICENSE-2.0
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
 '''
 
 import sys, struct, copy
@@ -362,9 +370,9 @@ see opus2midi() and score2opus().
                     new_event[2] = ticks_so_far - new_event[1]
                     score_track.append(new_event)
                 elif pitch > 127:
-                    pass #_warn('opus2score: note_off with no note_on, bad pitch='+str(pitch))
+                    _warn('opus2score: note_off with no note_on, bad pitch='+str(pitch))
                 else:
-                    pass #_warn('opus2score: note_off with no note_on cha='+str(cha)+' pitch='+str(pitch))
+                    _warn('opus2score: note_off with no note_on cha='+str(cha)+' pitch='+str(pitch))
             elif opus_event[0] == 'note_on':
                 cha = opus_event[2]
                 pitch = opus_event[3]
@@ -383,7 +391,7 @@ see opus2midi() and score2opus().
             for new_e in note_on_events:
                 new_e[2] = ticks_so_far - new_e[1]
                 score_track.append(new_e)
-                pass #_warn("opus2score: note_on with no note_off cha="+str(new_e[3])+' pitch='+str(new_e[4])+'; adding note_off at end')
+                _warn("opus2score: note_on with no note_off cha="+str(new_e[3])+' pitch='+str(new_e[4])+'; adding note_off at end')
         score.append(score_track)
     _clean_up_warnings()
     return score
@@ -1223,7 +1231,6 @@ def _consistentise_ticks(scores):  # 3.6
         iscore += 1
     return new_scores
 
-
 ###########################################################################
 
 def _decode(trackdata=b'', exclude=None, include=None,
@@ -1261,9 +1268,13 @@ The options:
 
         # Slice off the delta time code, and analyze it
         [time, remainder] = _unshift_ber_int(trackdata)
+        # XXX need to detect failure and either
+        # quit the while loop or just return [] and abort the track
 
         # Now let's see what we can make of the command
         first_byte = trackdata.pop(0) & 0xFF
+        # XXX need to detect failure and either
+        # quit the while loop or just return [] and abort the track
 
         if (first_byte < 0xF0):  # It's a MIDI event
             if (first_byte & 0x80):
@@ -1288,7 +1299,7 @@ The options:
             #################################################################
             # MIDI events
 
-            if (command      == 0x80):
+            if (command   == 0x80):
                 if 'note_off' in exclude:
                     continue
                 E = ['note_off', time, channel, parameter[0], parameter[1]]
