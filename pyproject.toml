@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pianoear"
-version = "26.12.30"
+version = "26.12.31"
 description = "First-of-its-kind, SOTA, HQ, Hi-Fi stereo neural piano MIDI synthesizer"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
@@ -28,6 +28,7 @@ dependencies = [
   "scipy",
   "pyloudnorm",
   "midisplitter",
+  "midirenderer",
   "pytest"
 ]
 
@@ -63,8 +64,6 @@ classifiers = [
   "Operating System :: OS Independent",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3 :: Only",
-  "Programming Language :: Python :: 3.8",
-  "Programming Language :: Python :: 3.9",
   "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
@@ -89,4 +88,4 @@ SoundCloud = "https://soundcloud.com/aleksandr-sigalov-61/sets/pianoear"
 Documentation = "https://github.com/asigalov61/pianoear"
 Issues = "https://github.com/asigalov61/pianoear/issues"
 Discussions = "https://github.com/asigalov61/pianoear/discussions"
-Dataset = "https://huggingface.co/datasets/projectlosangeles/Discover-MIDI-Dataset"
+Dataset = "https://huggingface.co/datasets/projectlosangeles/maestro-v3.0.0"
