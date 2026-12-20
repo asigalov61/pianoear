@@ -1,0 +1,13 @@
+huggingface_hub
+torch
+z-transformers
+numpy
+soundfile
+soxr
+matplotlib
+tqdm
+ipywidgets
+scipy
+pyloudnorm
+midisplitter
+pytest
