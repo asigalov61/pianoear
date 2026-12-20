@@ -6,10 +6,10 @@ import numpy as np
 import pytest
 import torch
 
-if __package__:
-    from .compile_utils import add_compile_args, compile_kernel, compile_modes, mode_from_args
-    from .flow import Config, PianoFlow, generate
-    from .performance import FEATURES
+if __package__ and "." in __package__:
+    from ..compile_utils import add_compile_args, compile_kernel, compile_modes, mode_from_args
+    from ..flow import Config, PianoFlow, generate
+    from ..performance import FEATURES
 
 else:
     from compile_utils import add_compile_args, compile_kernel, compile_modes, mode_from_args

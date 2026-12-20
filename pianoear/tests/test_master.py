@@ -7,8 +7,8 @@ import pytest
 import soundfile as sf
 from scipy.signal import resample_poly
 
-if __package__:
-    from . import master
+if __package__ and "." in __package__:
+    from .. import master
     
 else:
     import master

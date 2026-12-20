@@ -12,15 +12,15 @@ import pytest
 import soundfile as sf
 import torch
 
-if __package__:
-    from . import MIDI
-    from . import prepare
-    from . import render
-    from . import train
-    from .batches import Windows
-    from .codec import HOP, LATENT, RATE, SHA
-    from .flow import Config, PianoFlow
-    from .performance import FEATURES, KEYS, WIDTH, make_roll, read_midi, resolve_pedals
+if __package__ and "." in __package__:
+    from .. import MIDI
+    from .. import prepare
+    from .. import render
+    from .. import train
+    from ..batches import Windows
+    from ..codec import HOP, LATENT, RATE, SHA
+    from ..flow import Config, PianoFlow
+    from ..performance import FEATURES, KEYS, WIDTH, make_roll, read_midi, resolve_pedals
 
 else:
     import MIDI

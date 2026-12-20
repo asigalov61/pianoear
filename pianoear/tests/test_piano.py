@@ -7,14 +7,14 @@ import pytest
 import soundfile as sf
 import torch
 
-if __package__:
-    from . import MIDI
-    from .batches import Windows
-    from .codec import HOP, LATENT, Codec
-    from .flow import Config, PianoFlow, generate, generated_history, objective
-    from .performance import FEATURES, KEYS, WIDTH, make_roll, read_midi
-    from .prepare import discover, load_pair, metadata_rows
-    from .render import write_audio
+if __package__ and "." in __package__:
+    from .. import MIDI
+    from ..batches import Windows
+    from ..codec import HOP, LATENT, Codec
+    from ..flow import Config, PianoFlow, generate, generated_history, objective
+    from ..performance import FEATURES, KEYS, WIDTH, make_roll, read_midi
+    from ..prepare import discover, load_pair, metadata_rows
+    from ..render import write_audio
     
 else:
     import MIDI
